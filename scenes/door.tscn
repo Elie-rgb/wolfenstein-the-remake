@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b1ilucp3rhap1"]
+
+[node name="Door" type="StaticBody3D" unique_id=2144158951]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=116780956]
+
+[node name="Area3D" type="Area3D" parent="." unique_id=1475517601]
+
+[node name="Sprite3D" type="Sprite3D" parent="." unique_id=1631785863]

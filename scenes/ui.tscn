@@ -1,0 +1,546 @@
+[gd_scene format=3 uid="uid://ijwkopaeydlx"]
+
+[ext_resource type="Texture2D" uid="uid://cypfi3ejep5n8" path="res://Assets/wolfweapons.png" id="1_nt7q6"]
+[ext_resource type="Script" uid="uid://da37hcrk8el3i" path="res://scenes/ui.gd" id="1_x4jx1"]
+[ext_resource type="Texture2D" uid="uid://b6ao2v7gc51bl" path="res://Assets/bjface.png" id="3_yev5y"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p7vwb"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(64, 32, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ktti3"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(128, 32, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cgfq5"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(192, 32, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x4jx1"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(0, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7dvkv"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(64, 64, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vdcm2"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(128, 64, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6rmj2"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(192, 64, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vsj0x"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(64, 96, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qsv74"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(128, 96, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1mc3"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(192, 96, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yev5y"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(64, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gdt2y"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(128, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wm3ai"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(192, 0, 64, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8dubc"]
+atlas = ExtResource("1_nt7q6")
+region = Rect2(256, 0, 64, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yev5y"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p7vwb")
+}],
+"loop": false,
+"name": &"gun_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ktti3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cgfq5")
+}],
+"loop": false,
+"name": &"gun_shoot",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_x4jx1")
+}],
+"loop": false,
+"name": &"knife_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7dvkv")
+}],
+"loop": false,
+"name": &"machine_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vdcm2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6rmj2")
+}],
+"loop": false,
+"name": &"machine_shoot",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vsj0x")
+}],
+"loop": false,
+"name": &"mini_idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qsv74")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h1mc3")
+}],
+"loop": false,
+"name": &"mini_shoot",
+"speed": 12.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yev5y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gdt2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wm3ai")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8dubc")
+}],
+"loop": false,
+"name": &"stab",
+"speed": 16.0
+}]
+
+[sub_resource type="LabelSettings" id="LabelSettings_yev5y"]
+font_size = 32
+
+[sub_resource type="LabelSettings" id="LabelSettings_x4jx1"]
+font_size = 30
+outline_size = 3
+outline_color = Color(0, 0, 0, 1)
+shadow_size = 8
+shadow_color = Color(0, 0, 0, 1)
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cof4p"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7tlh"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(64, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8k7j3"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jkdwc"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(576, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rlppe"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(608, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ycmcx"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(640, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kupmu"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(480, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_catpy"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(512, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_41akx"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(544, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sesyt"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(384, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gglip"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(416, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0tsab"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(448, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i5tog"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(288, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rleeb"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(320, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wu1et"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(352, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wquew"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(192, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pawqx"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(224, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vrs6"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(256, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ukrhx"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(96, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5ls34"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(128, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fsl8s"]
+atlas = ExtResource("3_yev5y")
+region = Rect2(160, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x4rqp"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cof4p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7tlh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8k7j3")
+}],
+"loop": true,
+"name": &"100",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jkdwc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rlppe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ycmcx")
+}],
+"loop": true,
+"name": &"15",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kupmu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_catpy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_41akx")
+}],
+"loop": true,
+"name": &"30",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sesyt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gglip")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0tsab")
+}],
+"loop": true,
+"name": &"45",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i5tog")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rleeb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wu1et")
+}],
+"loop": true,
+"name": &"60",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wquew")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pawqx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vrs6")
+}],
+"loop": true,
+"name": &"75",
+"speed": 3.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ukrhx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5ls34")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fsl8s")
+}],
+"loop": true,
+"name": &"90",
+"speed": 3.0
+}]
+
+[node name="ui" type="CanvasLayer" unique_id=13027579]
+script = ExtResource("1_x4jx1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1664485513]
+position = Vector2(550, 487)
+scale = Vector2(5, 5)
+sprite_frames = SubResource("SpriteFrames_yev5y")
+animation = &"stab"
+autoplay = "knife_idle"
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=702003115]
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -615.0
+offset_top = -88.0
+offset_right = 611.0
+grow_horizontal = 2
+grow_vertical = 0
+color = Color(0, 0.101960786, 0.5529412, 1)
+
+[node name="HEALTH" type="Label" parent="." unique_id=1232675386]
+anchors_preset = -1
+anchor_left = 0.58400005
+anchor_top = 0.864
+anchor_right = 0.684
+anchor_bottom = 1.0
+offset_left = 24.231934
+offset_top = 38.12799
+offset_right = 11.031982
+offset_bottom = -5.0
+label_settings = SubResource("LabelSettings_yev5y")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="SCORE" type="Label" parent="." unique_id=736352165]
+anchors_preset = -1
+anchor_left = 0.58400005
+anchor_top = 0.864
+anchor_right = 0.684
+anchor_bottom = 1.0
+offset_left = -499.76807
+offset_top = 38.12799
+offset_right = -512.968
+offset_bottom = -5.0
+label_settings = SubResource("LabelSettings_yev5y")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="LIVES" type="Label" parent="." unique_id=224324282]
+anchors_preset = -1
+anchor_left = 0.58400005
+anchor_top = 0.864
+anchor_right = 0.684
+anchor_bottom = 1.0
+offset_left = -247.76807
+offset_top = 39.12799
+offset_right = -260.96802
+offset_bottom = -4.0
+label_settings = SubResource("LabelSettings_yev5y")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="LEVEL" type="Label" parent="." unique_id=1435843090]
+anchors_preset = -1
+anchor_left = 0.58400005
+anchor_top = 0.864
+anchor_right = 0.684
+anchor_bottom = 1.0
+offset_left = -391.76807
+offset_top = 41.12799
+offset_right = -404.96802
+offset_bottom = -2.0
+label_settings = SubResource("LabelSettings_yev5y")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="AMMO" type="Label" parent="." unique_id=443491008]
+anchors_preset = -1
+anchor_left = 0.69200003
+anchor_top = 0.93200004
+anchor_right = 0.809
+anchor_bottom = 1.0
+offset_left = 51.81598
+offset_top = -4.936035
+offset_right = 19.031982
+offset_bottom = -4.0
+label_settings = SubResource("LabelSettings_yev5y")
+horizontal_alignment = 1
+vertical_alignment = 2
+
+[node name="Label1" type="Label" parent="." unique_id=925815885]
+anchors_preset = -1
+anchor_left = 0.56700003
+anchor_top = 0.864
+anchor_right = 0.70000005
+anchor_bottom = 1.0
+offset_left = 22.815979
+offset_top = 3.1279907
+offset_right = 13.599976
+offset_bottom = -39.0
+text = "HEALTH"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label2" type="Label" parent="." unique_id=787722413]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = 40.552002
+offset_top = -0.8720093
+offset_right = 20.967957
+offset_bottom = -0.23199463
+text = "AMMO"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label6" type="Label" parent="." unique_id=1100088695]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = 192.552
+offset_top = 3.1279907
+offset_right = 172.96796
+offset_bottom = 3.7680054
+text = "WEAPON"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label3" type="Label" parent="." unique_id=2118611188]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = -375.448
+offset_top = -4.8720093
+offset_right = -395.03204
+offset_bottom = -4.2319946
+text = "LIVES"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label4" type="Label" parent="." unique_id=775330279]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = -516.448
+offset_top = -2.8720093
+offset_right = -536.03204
+offset_bottom = -2.2319946
+text = "LEVEL"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label5" type="Label" parent="." unique_id=362849521]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = -627.448
+offset_top = -2.8720093
+offset_right = -647.03204
+offset_bottom = -2.2319946
+text = "SCORE"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="Label7" type="Label" parent="." unique_id=882750955]
+anchors_preset = -1
+anchor_left = 0.674
+anchor_top = 0.864
+anchor_right = 0.81600004
+anchor_bottom = 0.934
+offset_left = -771.448
+offset_top = -532.872
+offset_right = -791.03204
+offset_bottom = -532.232
+text = "Find the portal without being killed by the Nazis"
+label_settings = SubResource("LabelSettings_x4jx1")
+horizontal_alignment = 1
+
+[node name="bj" type="AnimatedSprite2D" parent="." unique_id=2006958672]
+position = Vector2(605.00006, 606)
+scale = Vector2(3.9062505, 2.4062498)
+sprite_frames = SubResource("SpriteFrames_x4rqp")
+animation = &"100"
+autoplay = "100"
+
+[node name="WEAPON" type="TextureRect" parent="." unique_id=1322999176]
+offset_left = 969.0
+offset_top = 600.0
+offset_right = 1115.0
+offset_bottom = 647.0
